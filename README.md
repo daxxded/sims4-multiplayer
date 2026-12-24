@@ -101,3 +101,7 @@ Never commit files from the game itself (EA's code or assets).
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Thanks
+
+Thank you, Sora
