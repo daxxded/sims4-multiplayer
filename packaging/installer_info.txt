@@ -1,0 +1,24 @@
+Sims 4 Multiplayer - what this installs
+
+A fan-made companion app to play The Sims 4 together (up to 4 players).
+It is not made by or affiliated with Electronic Arts or Maxis.
+
+What it does on your PC:
+- Installs only into your own user folder. It needs no administrator
+  rights and changes no system settings.
+- When you choose it in the app's Setup check, it copies one small mod
+  file (s4mp_bridge.ts4script) into your Sims 4 Mods folder and turns on
+  script mods in the game's Options.ini, after making a backup of it.
+- When you host a game, it can ask your router to open one port
+  (TCP 47200), only while the lobby is open, and offers to add a Windows
+  Firewall rule for that port. Windows asks you to approve that rule.
+
+What it never does:
+- It never edits or overwrites your saves. A save received from a host
+  is stored as a new save slot.
+- It sends nothing anywhere except to the players in your lobby.
+- It contains no ads, trackers or accounts.
+
+You can remove everything with Windows' "Apps > Installed apps", or the
+Uninstall shortcut in the Start menu. To also remove the mod, delete the
+Mods\S4MP folder in your Sims 4 folder.
